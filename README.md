@@ -1,3 +1,12 @@
+> [!WARNING]
+> **Project discontinued (August 2026).** MGB64 is no longer developed,
+> maintained, or supported. This repository is archived and read-only: no
+> further releases, bug fixes, or responses to issues should be expected, and
+> existing downloads are provided as-is with no warranty or support. The
+> hosted web demo has been taken down. If you are looking for an actively
+> maintained port of this game, other community projects have since surpassed
+> this one — seek those out instead.
+
 <h1 align="center">MGB64</h1>
 <p align="center"><em>Man with the Golden Build</em></p>
 
@@ -9,7 +18,7 @@ it can be studied, preserved, and run natively on modern machines.
 
 <p align="center">
 <a href="LICENSE"><img alt="License: MIT (first-party)" src="https://img.shields.io/badge/license-MIT%20(first--party)-blue.svg"></a>
-<img alt="Status: experimental" src="https://img.shields.io/badge/status-experimental-orange.svg">
+<img alt="Status: discontinued" src="https://img.shields.io/badge/status-discontinued-lightgrey.svg">
 <img alt="Bring your own ROM" src="https://img.shields.io/badge/assets-bring%20your%20own%20ROM-red.svg">
 </p>
 
